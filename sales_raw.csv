@@ -1,0 +1,18 @@
+order_id,date,category,units,unit_price,status 
+S001,2026-09-01,Books,2,12.50,completed 
+S002,2026-09-02,Stationery,5,2.00,completed 
+S003,2026-09-03,Accessories,1,25.00,completed 
+S004,2026-09-04, books ,1,12.50,completed 
+S004,2026-09-04, books ,1,12.50,completed 
+S005,2026-09-05,Stationery,,3.00,completed 
+S006,2026-09-06,Accessories,2,20.00,cancelled 
+S007,2026-09-07,Books,three,10.00,completed 
+S008,2026-09-08,Stationery,4,2.50,completed 
+S009,2026-09-09,Accessories,-1,25.00,completed 
+S010,not-a-date,Books,1,15.00,completed 
+S011,2026-10-01,Books,3,10.00,completed 
+S012,2026-10-02,Stationery,10,1.50,completed 
+S013,2026-10-03,Accessories,2,20.00,completed 
+S014,2026-10-04,,1,5.00,completed 
+S015,2026-10-05,Books,1,0,completed 
+S016,2026-10-06,Accessories,1,30.00,cancelled 
